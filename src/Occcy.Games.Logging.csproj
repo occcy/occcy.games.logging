@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>.net10.0</TargetFramework>
+		<RootNamespace>Occcy.Games</RootNamespace>
+		<AssemblyName>Occcy.Games.Logging</AssemblyName>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<EnableDefaultItems>false</EnableDefaultItems>
+		<Platforms>x64</Platforms>
+	</PropertyGroup>
+	<PropertyGroup>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<Description>A small, thread-safe file logger for game dev.</Description>
+		<PackageId>Occcy.Games.Logging</PackageId>
+		<PackageTags>Logging Log-File</PackageTags>
+		<VersionPrefix>1.0.0</VersionPrefix>
+		<Authors>Björn Albowitz</Authors>
+		<Copyright>Copyright (c) 2026, Björn Albowitz</Copyright>
+		<PackageLicenseExpression>BSD-2-Clause</PackageLicenseExpression>
+		<PackageReadmeFile>readme.md</PackageReadmeFile>
+		<PackageProjectUrl>https://github.com/occcy/occcy.games.logging</PackageProjectUrl>
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+		<DebugType>none</DebugType>
+		<DebugSymbols>false</DebugSymbols>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="../LICENSE" Pack="true" PackagePath="/" />
+		<None Include="../readme.md" Pack="true" PackagePath="/" />
+	</ItemGroup>
+	<ItemGroup>
+		<Compile Include="Log.cs" />
+		<Compile Include="Severity.cs" />
+	</ItemGroup>
+</Project>
